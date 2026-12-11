@@ -21,8 +21,8 @@
     "db:migrate:test": "DATABASE_URL=postgres://app:app@localhost:5432/app_test pnpm --filter @app/db migrate"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.10",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
